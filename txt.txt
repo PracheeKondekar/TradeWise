@@ -1,0 +1,124 @@
+ only make backend folder
+ ---frontend folder will be created with this command
+ npx create-react-app frontend
+
+ node modules can be recreated using package.json
+
+ package-lock.json keeps the dependencies of packages installed in package-locj.json
+no changes in package-lock
+
+changes in package.json ..not manually..with the help of terminal 
+
+robots.txt---seo---after reading this file--website will be scrolled
+  
+
+  github initialization
+  
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (master)
+$ git init
+Initialized empty Git repository in C:/Users/prach/Desktop/coding/TradeWise/frontend/.git/
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (master)
+$ git add .
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/manifest.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/robots.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/index.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/index.js', LF will be replaced by CRLF the next time Git touches it
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (master)
+$ git add .
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (master)
+$ git commit -m
+error: switch `m' requires a value
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (master)
+$ git commit -m "initial setup"
+[master (root-commit) 6c6066d] initial setup
+//some files are deleted
+ 8 files changed, 17468 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 package-lock.json
+ create mode 100644 package.json
+ create mode 100644 public/index.html
+ create mode 100644 public/manifest.json
+ create mode 100644 public/robots.txt
+ create mode 100644 src/index.css
+ create mode 100644 src/index.js
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (master)
+$ git checkout -b project-structure
+Switched to a new branch 'project-structure'
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (project-structure)
+$
+****making component
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (project-structure)
+$ cd src
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend/src (project-structure)
+$ mkdir landing_page
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend/src (project-structure)
+$ cd landing_page
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend/src/landing_page (project-structure)
+$ mkdir home
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend/src/landing_page (project-structure)
+$ mkdir signup
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend/src/landing_page (project-structure)
+$ mkdir about
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend/src/landing_page (project-structure)
+$ mkdir product
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend/src/landing_page (project-structure)
+$ mkdir pricing
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend/src/landing_page (project-structure)
+$ mkdir support
+
+make empty folder structureand files in src
+***git add
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (project-structure)
+$ git add .
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (project-structure)
+$ git commit -m "component-structure setup"
+[project-structure fd3da51] component-structure setup
+ 24 files changed, 5 insertions(+), 24 deletions(-)
+ create mode 100644 src/landing_page/Footer.js
+ create mode 100644 src/landing_page/OpenAccounts.js
+ create mode 100644 src/landing_page/about/AboutPage.js
+ create mode 100644 src/landing_page/about/Hero.js
+ create mode 100644 src/landing_page/about/Team.js
+ create mode 100644 src/landing_page/home/Awards.js
+ create mode 100644 src/landing_page/home/Education.js
+ create mode 100644 src/landing_page/home/Hero.js
+ create mode 100644 src/landing_page/home/HomePage.js
+ create mode 100644 src/landing_page/home/Navbar.js
+ create mode 100644 src/landing_page/home/Pricing.js
+ create mode 100644 src/landing_page/home/Stats.js
+ create mode 100644 src/landing_page/pricing/Brokerage.js
+ create mode 100644 src/landing_page/pricing/Hero.js
+ create mode 100644 src/landing_page/pricing/PricingPage.js
+ create mode 100644 src/landing_page/product/Hero.js
+ create mode 100644 src/landing_page/product/LeftSection.js
+ create mode 100644 src/landing_page/product/RightSection.js
+ create mode 100644 src/landing_page/product/Universe.js
+ create mode 100644 src/landing_page/signup/Signup.js
+ create mode 100644 src/landing_page/support/CreateTicket.js
+ create mode 100644 src/landing_page/support/Hero.js
+ create mode 100644 src/landing_page/support/SupportPage.js
+
+prach@LAPTOP-UL8QS5I3 MINGW64 ~/desktop/coding/tradewise/frontend (project-structure)
+$ git checkout -b home-component
+Switched to a new branch 'home-component'
